@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CarZone</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #0f0f0f;
+            color: white;
+        }
+
+        header {
+            background: black;
+            padding: 15px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h1 {
+            color: cyan;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 18px;
+        }
+
+        nav a:hover {
+            color: cyan;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 50px;
+        }
+
+        .hero img {
+            width: 500px;
+            border-radius: 20px;
+            box-shadow: 0 0 25px cyan;
+            margin-top: 20px;
+        }
+
+        .hero h2 {
+            font-size: 40px;
+        }
+
+        .hero p {
+            color: #ccc;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 12px 30px;
+            background: cyan;
+            color: black;
+            font-size: 18px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .btn:hover {
+            background: white;
+        }
+
+        .cars {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin: 50px;
+        }
+
+        .card {
+            background: #1c1c1c;
+            width: 250px;
+            padding: 20px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 0 15px black;
+        }
+
+        .card img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        .card h3 {
+            margin: 15px 0 5px;
+        }
+
+        .card p {
+            color: #aaa;
+        }
+
+        footer {
+            background: black;
+            text-align: center;
+            padding: 15px;
+            margin-top: 40px;
+            color: gray;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>CarZone</h1>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Cars</a>
+        <a href="#">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>Experience the Power</h2>
+    <p>Luxury • Speed • Performance</p>
+
+    <img src="car.png">
+
+    <br>
+    <a href="#" class="btn">Explore Cars</a>
+</section>
+
+<section class="cars">
+    <div class="card">
+        <img src="car.png">
+        <h3>BMW M4</h3>
+        <p>High performance sports car</p>
+    </div>
+
+    <div class="card">
+        <img src="car.png">
+        <h3>Audi R8</h3>
+        <p>Luxury with speed</p>
+    </div>
+
+    <div class="card">
+        <img src="car.png">
+        <h3>Mercedes AMG</h3>
+        <p>Power meets comfort</p>
+    </div>
+</section>
+
+<footer>
+    © 2025 CarZone | All Rights Reserved
+</footer>
+
+</body>
+</html>
